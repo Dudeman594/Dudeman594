@@ -1,4 +1,4 @@
-## Hi there 👋
+--About Me--
 
 <!--
 **Dudeman594/Dudeman594** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,10 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+💻I'm currently purshing a degree in Computer Science & Infomation Security
+
+I want to learn more Lua for game development👾
+
+
+
+
